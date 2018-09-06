@@ -45,6 +45,8 @@ While users get insights from the cognos dashboard, we can include another tab o
 
 # Flow
 
+![WKSCreateProject](https://github.com/IBM/model-evaluation-workbench/blob/master/Images/RWML_Arch.jpg)
+
 # Included Components
 
 * [JavaScript](https://www.w3schools.com/js/) - Develop forms to capture user inputs, later these forms can be imported to cognos dashboards.
