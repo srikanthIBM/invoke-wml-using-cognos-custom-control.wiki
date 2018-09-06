@@ -69,4 +69,6 @@ It gives the capability to create a real time dashboard where one can pass the i
 
 # Links
 
+* [Cognos Integration to external charts](https://developer.ibm.com/recipes/tutorials/cognos-integration-to-external-charts/)
 
+* [D3 Component layouts](https://www.ibm.com/developerworks/analytics/library/os-dataviz2/index.html)
