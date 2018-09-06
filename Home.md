@@ -15,14 +15,9 @@ Analytics
 
 # Introduction
 
-In scenarios where there is a need to see a real time Machine Learning model output from Cognos Dashboard then we need to have an external mechanism to invoke the model & pass the parameters and finally the scores are written back to the database. Cognos reads the latest scores from the database and displays on the dashboard. This is a tedious process of displaying the machine learning model outputs on the dashboard dynamically.
-
-The latest version(11.0.11) of Cognos comes with Custom control feature. It gives the capability to create a real time dashboard where we can pass the inputs through a custom widget which internally invokes the model through REST API, gets the output and displays on the dashboard.
-
-For this, one need to build a custom widget using Java Script to get inputs and to show outputs as d3 chart. Then this widget can be imported into Cognos dashboard and gets real time output.
-
-In this pattern, we will demonstrate to build custom widget , integration of the custom widget in Cognos and to invoke the Machine learning model from the Cognos Dashboard.
+In this pattern, we will demonstrate to build custom widget, integration of the custom widget in Cognos and to invoke the Machine learning model from the Cognos Dashboard.
 The dataset considered here is Telecom sample customer data, using that data we Predict behaviour to retain the customers. You can analyse all relevant customer data and develop focused customer retention programs.
+For this, one need to build a custom widget using Java Script to get inputs and to show outputs as d3 chart. Then this widget can be imported into Cognos dashboard and gets real time output.
 
 
 # Author
@@ -64,6 +59,11 @@ While users get insights from the cognos dashboard, we can include another tab o
 
 
 # Blog
+
+In scenarios where there is a need to see a real time Machine Learning model output from Cognos Dashboard then we need to have an external mechanism to invoke the model & pass the parameters and finally the scores are written back to the database. Cognos reads the latest scores from the database and displays on the dashboard. This is a tedious process of displaying the machine learning model outputs on the dashboard dynamically.
+
+The latest version(11.0.11) of Cognos comes with Custom control feature which is too cool and very helpful. 
+It gives the capability to create a real time dashboard where one can pass the inputs through a custom widget which internally invokes the model through REST API, gets the output and displays on the dashboard. This Custom control widget is built using JavaScript and d3js.
 
 
 
