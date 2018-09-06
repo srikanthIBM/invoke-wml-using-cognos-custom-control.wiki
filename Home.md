@@ -15,15 +15,15 @@ Analytics
 
 # Introduction
 
-If there is a need to see a real time Machine Learning model output from Cognos Dashboard then we need to have an external mechanism to invoke the model & pass the parameters and finally the scores are written back to the database. Cognos reads the latest scores from the database and displays on the dashboard. This is a little tedious process of displaying the machine learning model outputs.
-
-Predict behaviour to retain customers. You can analyse all relevant customer data and develop focused customer retention programs.
+In scenarios where there is a need to see a real time Machine Learning model output from Cognos Dashboard then we need to have an external mechanism to invoke the model & pass the parameters and finally the scores are written back to the database. Cognos reads the latest scores from the database and displays on the dashboard. This is a tedious process of displaying the machine learning model outputs on the dashboard dynamically.
 
 The latest version(11.0.11) of Cognos comes with Custom control feature. It gives the capability to create a real time dashboard where we can pass the inputs through a custom widget which internally invokes the model through REST API, gets the output and displays on the dashboard.
 
 For this, one need to build a custom widget using Java Script to get inputs and to show outputs as d3 chart. Then this widget can be imported into Cognos dashboard and gets real time output.
 
 In this pattern, we will demonstrate to build custom widget , integration of the custom widget in Cognos and to invoke the Machine learning model from the Cognos Dashboard.
+The dataset considered here is Telecom sample customer data, using that data we Predict behaviour to retain the customers. You can analyse all relevant customer data and develop focused customer retention programs.
+
 
 # Author
 
@@ -31,11 +31,22 @@ By srikanth.manne@in.ibm.com, shikha.mah@in.ibm.com and jeremiah.joseph@in.ibm.c
 
 # Code
 
+https://github.com/invoke-wml-using-cognos-custom-control/
+
 # Demo
+
+Will be uploaded soon
 
 # Video
 
+Will be uploaded soon
+
 # Overview
+
+This code pattern details about invoking the watson machine learning or the predictive models hosted on IBM cloud from IBM Cognos report/dashboard. Many of the cognos users get the requirements to dynamically get scores/prediction results of the ml models from within the cognos console. But, with older version versions of cognos application we do not have straight forward solution or option to invoke these models directly. 
+Here is a good news for all those users. Now, with the latest versions of the release(for demo purpose used cognos 11.0.11), we could use custom widget built using Java scripts/D3 charts to invoke models hosted on cloud platform.
+While users get insights from the cognos dashboard, we can include another tab or a dashboard within the same application where once can input the model required parameters and get instant predicted outputs.
+
 
 # Flow
 
