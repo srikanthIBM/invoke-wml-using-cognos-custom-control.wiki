@@ -47,6 +47,14 @@ While users get insights from the cognos dashboard, we can include another tab o
 
 ![WRML_Cognos](https://github.com/srikanthIBM/invoke-wml-using-cognos-custom-control/blob/master/images/RWML_Arch.png)
 
+1. Create the forms using js and charts using D3js.
+2. Create Watson Machine Learning or the predictive Model.
+3. Launch Cognos either on Google chrome or mozilla firefox.
+4. From the cognos dashboard, pass the input parameters in the form and click submit button.
+5. Invokes ML models based on the input paramaeters.
+6. Gets output from the model and sends to the cognos dashboard to display
+
+
 # Included Components
 
 * [JavaScript](https://www.w3schools.com/js/) - Develop forms to capture user inputs, later these forms can be imported to cognos dashboards.
