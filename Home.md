@@ -45,7 +45,7 @@ While users get insights from the cognos dashboard, we can include another tab o
 
 # Flow
 
-!(https://github.com/srikanthIBM/invoke-wml-using-cognos-custom-control/blob/master/images/test.png)
+![WRML_Cognos](https://github.com/srikanthIBM/invoke-wml-using-cognos-custom-control/blob/master/images/test.png)
 
 # Included Components
 
