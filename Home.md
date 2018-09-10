@@ -61,7 +61,7 @@ While users get insights from the cognos dashboard, we can include another tab o
 
 * [d3js](https://d3js.org/) - Develop charts like pie, bar, or some fancy charts sunburst etc which can later be imported to cognos application.
 
-* [Cognos 11.0.11] - Cognos BI server.
+* Cognos (version 11.0.11) BI server - On Prim version of Cognos.
 
 # Featured technologies
 
